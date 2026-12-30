@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f9f7f1">
+<meta name="description" content="Пять планировок. Выберите цвета, сравните эскизы и рассчитайте стоимость шкафов.">
+<meta property="og:title" content="Детская на вырост">
+<meta property="og:description" content="5 планировок · 25 палитр · 15 смет шкафов">
+<link rel="preload" as="image" href="r2-0.jpg">
+<title>Детская на вырост · 25 интерьеров и 15 смет</title>
+<style>
+:root{--ink:#203d35;--dim:#51665e;--line:#d5d9cd;--paper:#f9f7f1;--rust:#994728;--leaf:#315e4f;--soft:#e6ece2;--serif:Georgia,'Times New Roman',serif;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 'Segoe UI',system-ui,sans-serif}
+main{width:min(1480px,94%);margin:0 auto}header,nav,.line,.row,.toolbar,.foot,footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:21px 0 16px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(27px,3vw,44px)/1.1 var(--serif);letter-spacing:-.03em}
+h1 i{font-weight:400}button{background:none;color:inherit;cursor:pointer;font:inherit;border:none;margin:0;padding:0;touch-action:manipulation}
+button:focus-visible,summary:focus-visible{outline:3px solid #bd6245;outline-offset:3px}button:hover{color:var(--rust)}
+small,.cap,.kicker{font:600 12px/1.3 'Segoe UI',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.cap{color:var(--rust)}header small{color:var(--dim)}.toolbar{gap:9px;flex-wrap:wrap}
+.action{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 17px;border-radius:22px;border:1px solid #bac6bb;font-size:14px;font-weight:600;white-space:nowrap}
+.action:hover{background:#e8e4d8;color:var(--ink)}.active,.primary{background:var(--leaf);color:white;border-color:var(--leaf)}.primary:hover,.active:hover{background:#234d41;color:white}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:12px 0 22px}
+nav button{display:flex;justify-content:flex-start;align-items:baseline;gap:9px;text-align:left;border-bottom:2px solid transparent;padding:8px 3px 11px;font-size:clamp(14px,1.25vw,19px);font-weight:500;line-height:1.28}
+nav button span{font-size:13px;font-weight:600;color:var(--rust)}nav button[aria-pressed=true]{border-color:var(--leaf);font-weight:650}
+#content{display:grid;align-items:start;grid-template-columns:minmax(0,1.95fr) minmax(316px,1fr);gap:clamp(20px,3.3vw,56px)}
+h2{font:normal clamp(27px,2.4vw,38px)/1.1 var(--serif);letter-spacing:-.02em}
+.pic{aspect-ratio:1586/992;position:relative;display:block;width:100%;overflow:hidden;background:#ece9de;border-radius:6px;isolation:isolate;cursor:zoom-in}
+.pic img{position:absolute;max-width:none!important;width:100%;height:100%;top:0;left:0;display:block}
+.pic img.q{width:203%;height:203%;left:-.75%;top:-.75%}.pic img.rt{left:auto;right:-.75%}.pic img.bt{top:auto;bottom:-.75%}
+.pic.plan img{object-fit:contain}.pic.plan{background:#f9f7f1;border:1px solid var(--line)}
+.pic .zoom{position:absolute;z-index:2;right:12px;bottom:12px;background:#fffef0ed;color:var(--ink);padding:6px 12px;border-radius:22px;font-size:13px;font-weight:550;box-shadow:0 1px 5px #0001}
+.caption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0}
+.caption h3{font:normal clamp(19px,1.75vw,26px)/1.25 var(--serif)}.caption h3 em{font:600 17px 'Segoe UI',sans-serif;color:var(--rust);margin-right:12px}
+.sub{font-size:14px;color:var(--dim);line-height:1.43}.material{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:6px 0 18px}
+.material article{display:flex;gap:11px;align-items:center}.material b{font-size:14px;font-weight:550}.material small{display:block;color:var(--dim);font-size:11px}.chip,.sw{display:inline-block;flex:none;border:1px solid #0001;border-radius:50%}.chip{width:38px;height:38px}
+.sw{width:22px;height:22px}.trio{display:flex;gap:4px;justify-content:flex-end;align-items:center}
+aside{min-width:0}aside h2{margin:6px 0 10px}.idea{font-size:16px;line-height:1.48;color:#385348}
+.pal{display:grid;gap:6px;margin:11px 0 19px}.pal button{padding:10px 12px;display:grid;align-items:center;grid-template-columns:30px 1fr 76px;text-align:left;gap:6px;border:1px solid var(--line);border-radius:8px;font-size:15px;line-height:1.28}
+.pal button[aria-pressed=true]{background:var(--soft);border-color:#6e8d77;font-weight:600}
+.pal button:hover{border-color:var(--leaf)}.pal button .id{font-weight:650;font-size:14px;color:var(--rust)}
+.kicker{margin:20px 0 10px;color:var(--dim);font-size:11px}
+details{border-top:1px solid var(--line);font-size:15px;color:#374d43}
+summary{font-weight:600;color:var(--ink);cursor:pointer;padding:12px 0}
+details p{padding:0 0 13px}dl{margin:0 0 15px}dt{font-weight:600;margin:10px 0 2px;color:var(--ink)}dd{margin:0 0 8px}
+.advice{border-left:3px solid #aebfae;padding:3px 0 3px 15px;margin-top:8px;font-size:15px;color:#40584b}
+footer{align-items:flex-start;margin:26px 0 12px;padding:17px 0 24px;border-top:1px solid var(--line);font-size:13px;color:var(--dim);gap:25px}footer p{max-width:780px}footer span{white-space:nowrap}
+#pair{grid-template-columns:1fr 1fr;gap:24px;display:grid;align-items:start}
+#pair .pairpick{margin-top:5px;margin-bottom:16px;display:flex;gap:7px;flex-wrap:wrap}
+#pair .pairpick button{display:flex;gap:6px;line-height:1.3;align-items:center;border:1px solid var(--line);border-radius:28px;padding:7px 10px;font-size:13px;font-weight:600}
+#pair .pairpick .sw{width:13px;height:13px}#pair .pairpick .trio{gap:2px}#pair .pairpick button.chosen{border-color:var(--leaf);background:var(--soft)}
+#pair article{min-width:0}
+#pair h2{font-size:clamp(24px,2.1vw,31px);margin:5px 0 14px}
+#pair .row{margin-bottom:14px;min-height:74px}
+#pair .row h2{margin:3px 0 0}
+#pair .sub{padding:4px 0 7px}.compareNote{font-size:14px;color:var(--dim);padding:0 0 10px}
+dialog{background:var(--paper);max-width:97vw;width:min(1510px,96vw,135vh);max-height:97dvh;color:var(--ink);border:0;border-radius:10px;padding:13px}
+dialog::backdrop{background:#0d1b19d9}dialog .line{padding:3px 0 12px}dialog .pic{cursor:zoom-out}
+#notice{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:16px;box-shadow:0 6px 25px #0002;z-index:4;font-size:15px}
+[hidden]{display:none!important}
+@media(min-width:1051px) and (max-height:850px){main{width:min(1430px,94%)}header{padding:14px 0 10px}h1{font-size:34px}nav{padding:8px 0 14px}.idea{font-size:15px}.pal button{padding:9px 11px}.kicker{margin:13px 0 8px}}
+@media(max-width:1050px){#content{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:24px}nav button{gap:5px;font-size:14px}nav{gap:6px}#pair .row{display:block;min-height:112px}#pair .row h2{margin-bottom:8px}.kicker{margin-top:4px}}
+@media(max-width:720px){main{width:92%}header{gap:10px;padding:18px 0 9px}header small{display:none}header .toolbar{width:100%;justify-content:flex-start}
+.action{font-size:13px;min-height:37px;padding:7px 13px}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;padding:9px 0 12px;gap:4px}nav button{grid-column:span 2;font-size:13px;font-weight:550;min-height:39px;justify-content:center;align-items:center;text-align:center;padding:5px 1px;border-radius:4px;background:#eeeae0}nav button:nth-child(n+4){grid-column:span 3}nav button[aria-pressed=true]{background:var(--soft)}nav button span{font-size:11px}
+aside{display:flex;flex-direction:column;gap:14px}aside .texts{display:contents}aside .intro{order:1}aside .chooser{order:0}aside .specs{order:2}
+.pal{margin:4px 0;gap:5px}.pal button{padding:8px 10px;min-height:43px}.kicker{margin-top:8px}
+#content{gap:5px}.caption{padding:12px 0}.caption .action{padding:7px 10px;font-size:12px}.caption h3{font-size:19px}.caption h3 em{font-size:15px;margin-right:6px}
+.material{margin:0 0 8px;gap:7px}.material article{display:block;line-height:1.1}.material small{font-size:10px}.material b{font-size:12px}.chip{width:21px;height:21px;margin-bottom:5px}.pic .zoom{bottom:6px;right:7px;font-size:12px;padding:4px 9px}
+footer{display:block;margin-top:18px}footer span{display:block;margin-top:8px}#pair{grid-template-columns:1fr;gap:20px}#pair .row{display:flex;min-height:0;margin-bottom:9px}#pair .row h2{margin:4px 0 0}
+#pair .pairpick{margin-bottom:8px}#pair .pairpick button{padding:6px 8px}#pair .pairpick .sw{width:11px;height:11px}
+#pair article{border-bottom:1px solid var(--line);padding-bottom:6px}
+}
+@media(max-width:445px){nav button span{display:none}}@media(max-width:380px){nav button{font-size:12px}.action{padding:7px 10px;font-size:12px}#pair .row h2{font-size:21px}} 
+#pricing{margin-top:32px;padding:27px 0 0;border-top:2px solid #8da296;scroll-margin-top:10px;font-variant-numeric:tabular-nums}
+.budgetJump{color:var(--ink);text-decoration:none}.qhead,.qtotal,.qbuttons,.qinfo{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.qhead{margin-bottom:15px}.qhead h2{margin-top:8px}.qhead .cap{display:block;letter-spacing:.07em}
+#pricing p{max-width:90ch}.qhint{color:var(--dim);font-size:15px;margin-top:8px}.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:17px 0}
+.qgrid button{text-align:left;border:1px solid #b7c5ba;border-radius:10px;padding:16px 21px;display:grid;gap:5px;font-weight:600;position:relative}
+.qgrid button[aria-pressed=true]{background:var(--soft);border:1px solid var(--leaf);box-shadow:inset 0 0 0 1px var(--leaf)}
+.qgrid button[aria-pressed=true]::after{content:"✓";position:absolute;right:17px;top:11px;font-size:19px;color:var(--leaf)}
+.qgrid strong{font:normal clamp(27px,2.2vw,38px)/1.22 var(--serif)}.qgrid span{font-size:14px;color:var(--dim);font-weight:400}
+.qtotal{padding:16px 22px;background:var(--ink);color:#fff;border-radius:9px;justify-content:flex-start;column-gap:28px}
+.qtotal strong{font:normal 28px/1.1 var(--serif)}.qtotal label{display:flex;gap:9px;align-items:center;cursor:pointer;margin-right:auto}
+.qtotal input{width:20px;height:20px;accent-color:#966040;cursor:pointer}.qtotal span{white-space:nowrap}.qtotal b{font-weight:600}
+.qtext{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:19px 0 25px;color:#40584b;font-size:15px}
+.qtext h3{margin-bottom:6px;color:var(--ink);font:normal 23px/1.25 var(--serif)}
+#pricing details{margin-top:8px}#pricing summary{font-size:17px}#pricing a:not(.action){color:var(--leaf);text-underline-offset:.18em}#pricing a:hover{color:var(--rust)}
+.qscroll{overflow-x:auto;margin-bottom:12px}.qscroll table{width:100%;border-collapse:collapse;font-size:15px;color:var(--ink)}
+.qscroll tr{border-bottom:1px solid var(--line)}.qscroll th,.qscroll td{text-align:right;white-space:nowrap;padding:9px 16px}.qscroll th:first-child,.qscroll td:first-child{text-align:left;padding-left:4px}
+.qscroll th{font-weight:600;color:var(--dim)}.qscroll .qactive{background:var(--soft)}.qscroll tfoot{font-weight:650}.qscroll td:last-child,.qscroll th:last-child{padding-right:7px}
+.qscroll input{text-align:right;color:var(--ink);font:inherit;border:1px solid #acbbae;border-radius:6px;background:#fffefb;width:105px;padding:5px 9px}
+.qscroll input[aria-invalid=true]{border:2px solid var(--rust)}.qscroll input.qedited{background:#ffefd7}
+.qscroll th button{text-align:left;font-weight:600;text-decoration:underline;text-underline-offset:.22em}.qinfo{margin:0 0 12px}.qinfo p{font-size:14px;padding:0}
+#qmsg{color:var(--rust);min-height:1em;font-size:14px;margin:5px 0}#qmsg:empty{display:none}.qslug{display:block;font-size:13px;font-weight:400;color:var(--dim);margin-top:2px}
+.qbuttons{gap:9px}.qbuttons a{color:var(--dim);text-decoration:none}.qnote{font-size:14px;margin-top:13px;color:var(--dim)}
+@media(max-width:900px){.qgrid button{padding:14px}.qgrid button[aria-pressed=true]::after{top:9px;right:8px}.qgrid{gap:8px}.qscroll td,.qscroll th{padding:7px}.qtext{gap:15px}}
+@media(max-width:720px){.qgrid,.qtext{grid-template-columns:1fr}.qgrid button{grid-template-columns:1fr auto;align-items:center;padding:11px 14px}.qgrid button strong{grid-row:1;grid-column:2;font-size:24px}.qgrid button span{grid-row:2;grid-column:1/3;font-size:13px}.qgrid button[aria-pressed=true]::after{display:none}.qgrid button[aria-pressed=true] b:before{content:"✓  ";color:var(--leaf)}.qtotal{padding:13px;gap:9px;font-size:14px;justify-content:space-between}.qtotal label{flex-basis:100%}.qtotal strong{font-size:24px}.qscroll th,.qscroll td{font-size:14px}.qscroll input{font-size:16px;width:87px}.qtext h3{font-size:21px}.qhead .cap{font-size:11px}#pricing{padding-top:18px}.qedit thead{display:none}.qedit tbody,.qedit table,.qedit tfoot{display:block}.qedit tr{display:grid;grid-template-columns:1fr auto auto;align-items:center;padding:8px 0}.qedit td:first-child{grid-column:span 3;padding:3px 4px;white-space:normal}.qedit tr td:nth-child(2){text-align:left;padding-left:3px}.qedit td small{display:inline;font-size:12px;text-transform:none;letter-spacing:0;font-weight:400}.qedit tfoot tr{grid-template-columns:1fr auto}.qedit tfoot tr th{white-space:normal}.qedit td:last-child{min-width:89px}.qedit .qslug{display:inline;margin-left:10px}}
+@media(min-width:721px){.qedit td small{display:none}}
+@media print{.qbuttons,.qinfo button,.qtotal input,.qhead button,.toolbar,.budgetJump{display:none!important}.qscroll{overflow:visible}.qscroll td,.qscroll th{font-size:11px;padding:4px}.qgrid button,.qtotal,.qtotal *{background:white!important;color:#222!important}#pricing{break-before:page}.qtext,.qgrid,.qtotal,.qscroll tr{break-inside:avoid}}
+
+
+header .toolbar{gap:7px}.loadlink{text-decoration:none;color:var(--ink)}#downloads{border-top:1px solid var(--line);margin:38px 0 25px;padding:24px 0 0;scroll-margin-top:12px}
+#downloads .filenames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:17px 0}
+#downloads a{background:#fffefa;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;grid-template-columns:1fr auto;align-items:center;color:var(--ink);gap:6px;min-width:0}
+#downloads a:hover,#downloads a:focus-visible{border-color:var(--leaf);background:var(--soft)}
+#downloads a strong{font:normal 23px/1.1 var(--serif)}
+#downloads a small{font-size:13px;color:var(--dim);grid-column:1}
+#downloads a span{font-size:22px;color:var(--rust);grid-row:1/3;grid-column:2}
+#downloads p{font-size:14px;line-height:1.55;color:var(--dim);margin-top:8px;max-width:780px}
+#downloads h2{margin:0}#notice{width:max-content;max-width:90%}
+#selection{margin:10px 0;width:100%;border:1px solid var(--line);font-size:16px;padding:10px}
+@media(max-width:850px){#downloads .filenames{grid-template-columns:1fr;gap:8px}#downloads a{padding:14px}#downloads a strong{font-size:21px}}
+@media(max-width:560px){header .toolbar{display:grid;grid-template-columns:auto auto auto auto;gap:4px;justify-content:stretch}header .toolbar .action{padding:8px 6px;font-size:12px}#downloads .row{flex-wrap:wrap}}
+@media(max-width:389px){header .toolbar{grid-template-columns:1fr 1fr}header .toolbar .action{font-size:13px}}
+</style></head>
+<body><main>
+<header><h1>Детская <i>на вырост</i></h1><small>24 м² &nbsp; / &nbsp; 5 планировок &nbsp; / &nbsp; 25 палитр</small>
+<div class="toolbar"><a class="action budgetJump" href="#pricing">Шкафы и цены</a><button class="action" id="plan">План</button><button class="action primary" id="compare">Сравнить</button><a class="action loadlink" href="#downloads">Скачать</a></div></header>
+<nav id="tabs" aria-label="Планировки"></nav>
+<section id="content"><section id="mainpic"></section><aside><div class="texts"><div class="intro" id="intro"></div><div class="specs" id="specs"></div></div><div class="chooser"><p class="kicker">Пять цветовых решений</p><div class="pal" id="choices"></div></div></aside></section>
+<div id="pairInfo" class="compareNote" hidden>Первая планировка закреплена. Для второй выберите вкладку выше. Цвета можно менять под обоими изображениями.</div>
+<section id="pair" hidden></section>
+<section id="pricing" aria-label="Смета шкафов"></section>
+<section id="downloads" aria-label="Скачать проект">
+<div class="row"><h2>Взять с собой</h2><button class="action" id="sharepick">Скопировать ссылку на выбор</button></div>
+<p>По ссылке откроются выбранная комната, палитра и комплектация шкафа с исходными ценами. Если сравниваете две комнаты, сохранится вторая. Изменённые цены можно выгрузить в CSV в разделе «Шкафы и цены».</p>
+<input hidden id="selection" aria-label="Ссылка на выбор" readonly>
+<div class="filenames">
+<a href="album.pdf" download="Детская с расчётами.pdf"><strong>Полный альбом</strong><small>PDF · 18 страниц · 8,1 МБ</small><span aria-hidden="true">↓</span></a>
+<a href="wardrobes.pdf" download="Шкафы — 15 расчётов.pdf"><strong>15 смет шкафов</strong><small>PDF · 6 страниц · 140 КБ</small><span aria-hidden="true">↓</span></a>
+<a href="calculator.html" download="Детская с калькулятором.html"><strong>Калькулятор и эскизы</strong><small>HTML · без интернета · 8,5 МБ</small><span aria-hidden="true">↓</span></a>
+</div></section><div id="notice" role="status" hidden></div>
+<footer><p>Размеры комнаты и окон взяты с обмерного плана. Расстановка и высота мебели требуют проверки на месте. Цвета на экране ориентировочные. Для выбора отделки сравните образцы в комнате при дневном и вечернем свете.</p><span>6 105 × 3 945 мм &nbsp; · &nbsp; 2 окна</span></footer>
+</main>
+<dialog id="view"><div class="line"><strong id="viewname"></strong><button class="action" id="close">Закрыть</button></div><div id="viewpic"></div></dialog>
+<noscript>Для переключения палитр включите JavaScript или откройте PDF-альбом.</noscript>
+<script id="wdatalink" type="application/json">{"catalog":{"k60":{"title":"Каркас «Лион» 60 с петлями","price":8163,"url":"https://ufa.lemanapro.ru/product/karkas-shkafa-lion-60x2322x545-sm-ldsp-cvet-belyy-s-petlyami-85204754/","id":"85204754"},"k80":{"title":"Каркас «Лион» 80 с петлями","price":8667,"url":"https://ufa.lemanapro.ru/product/karkas-shkafa-lion-80x2322x545-sm-ldsp-cvet-belyy-s-petlyami-85204778/","id":"85204778"},"k40":{"title":"Каркас «Лион» 40 с петлями","price":7405,"url":"https://ufa.lemanapro.ru/product/karkas-shkafa-lion-40x2322x545-sm-ldsp-cvet-belyy-s-petlyami-85204769/","id":"85204769"},"d60":{"title":"Дверь 59,4 × 225,8 см","price":3018,"url":"https://ufa.lemanapro.ru/product/dver-dlya-shkafa-lion-594x2258x16-sm-ldsp-cvet-belyy-86521671/","id":"86521671"},"d40":{"title":"Дверь 39,6 × 225,8 см","price":2608,"url":"https://ufa.lemanapro.ru/product/dver-dlya-shkafa-lion-396x2258x16-sm-ldsp-cvet-belyy-86521674/","id":"86521674"},"s60":{"title":"Полки на 60 см, 2 шт.","price":1788,"url":"https://ufa.lemanapro.ru/product/polka-dlya-shkafa-lion-567x53-sm-ldsp-cvet-belyy-2-sht-85205658/","id":"85205658"},"s80":{"title":"Полки на 80 см, 2 шт.","price":2252,"url":"https://ufa.lemanapro.ru/product/polka-dlya-shkafa-lion-767x53-sm-ldsp-cvet-belyy-2-sht-85205672/","id":"85205672"},"s40":{"title":"Полки на 40 см, 2 шт.","price":1458,"url":"https://ufa.lemanapro.ru/product/polka-dlya-shkafa-lion-40x55-sm-ldsp-cvet-belyy-2-sht-85205665/","id":"85205665"},"rod":{"title":"Штанга 56 см на секцию 60","price":180,"url":"https://ufa.lemanapro.ru/product/shtanga-dlya-shkafa-56-sm-stal-cvet-hrom-86340454/","id":"86340454"},"grip":{"title":"Ручка-профиль 512 мм","price":735,"url":"https://ufa.lemanapro.ru/product/mebelnaya-ruchka-profil-matovyy-chernyy-512-mm-88021706/","id":"88021706"},"box":{"title":"Ящик на 60 см с доводчиком","price":3294,"url":"https://ufa.lemanapro.ru/product/vydvizhnoy-yashchik-dlya-shkafa-lion-54x192x511-ldsp-cvet-belyy-85204794/","id":"85204794"},"c1":{"title":"«Хочу домой» Классика Лайт","price":27736,"url":"https://ufa.lemanapro.ru/product/shkaf-kupe-hochu-domoy-klassika-layt-220x150x60-sm-4-polki-ldsp-cvet-belyy-91644300/","id":"91644300"},"c2":{"title":"Е1 «Экспресс»","price":36567,"url":"https://ufa.lemanapro.ru/product/shkaf-kupe-mebelnaya-kompaniya-e1-3-dvernyy-220x180x60-sm-zerkalo-9-polok-ldsp-cvet-belyy-1emt1180b-91931912/","id":"91931912"},"c3":{"title":"Е1 «Прайм»","price":39207,"url":"https://ufa.lemanapro.ru/product/shkaf-kupe-mebelnaya-kompaniya-e1-3-dvernyy-230x180x57-sm-9-polok-ldsp-cvet-belyy-1pdzd180b-91905515/","id":"91905515"},"u4":{"title":"«Руан», 4 ячейки","price":1824,"url":"https://ufa.lemanapro.ru/product/stellazh-konsensa-ruan-4-sekcii-70x70x317-sm-ldsp-cvet-belyy-89443354/","id":"89443354"},"u2":{"title":"«Руан», 2 ячейки","price":1286,"url":"https://ufa.lemanapro.ru/product/stellazh-konsensa-ruan-2-sekcii-36x70x317-sm-ldsp-cvet-belyy-89443374/","id":"89443374"},"bin":{"title":"Короб KONSENSA, 31 см","price":386,"url":"https://ufa.lemanapro.ru/product/korob-organayzer-konsensa-31x31x31-sm-polipropilen-cvet-grafitovyy-89388001/","id":"89388001"}},"schemes":[{"widths":[60,60,80],"site":"Слева от входа по левой стене","where":"Левая стена","slot":200,"fit":"Два модуля по 60 см и один на 80 см занимают все 200 см. Проверьте запас у книжных полок и выступа стены.","choices":[{"k60":2,"d60":2,"grip":4,"k80":1,"d40":2,"rod":3,"s60":1,"s80":2},{"k60":2,"d60":2,"grip":4,"k80":1,"d40":2,"rod":3,"s60":1,"s80":3,"box":1},{"k60":2,"d60":2,"grip":4,"k80":1,"d40":2,"rod":3,"s60":2,"s80":3,"box":2}],"draw":[[1,1,1],[1,2,0],[6,0,0]],"why":"В первой секции висят платья. Во второй две штанги для коротких вещей. Когда дочь подрастёт, нижнюю можно убрать. Справа шесть полок для трикотажа.","toys":{"u4":4,"bin":8},"zone":"Два ряда по 140,8 см между окнами и у входа. На плане для них есть 160 и 155 см. По четыре короба в нижних ячейках каждого ряда.","name":"Сад с котятами","width":200,"names":["База","Для школы","Больше ящиков"],"costs":[46017,51563,56645],"extra":10384,"with":[56401,61947,67029],"keys":["k60","k80","d60","d40","s60","s80","rod","grip","box"],"size":"200 × 232,2 × 56,1 см","features":["Полок 6   /   штанг 3   /   ящиков 0","Полок 8   /   штанг 3   /   ящиков 1","Полок 10   /   штанг 3   /   ящиков 2"]},{"widths":[60,60],"site":"Между окнами, рядом с книжными полками","where":"Между окнами","slot":135,"fit":"Из 165 см на плане 30 см оставляем под книги. Два шкафа займут 120 из оставшихся 135 см. Зазор 15 см можно закрыть добором.","choices":[{"k60":2,"d60":2,"grip":2,"rod":1,"s60":2},{"k60":2,"d60":2,"grip":2,"rod":2,"s60":2,"box":1},{"k60":2,"d60":2,"grip":2,"rod":2,"s60":3,"box":2}],"draw":[[1,1,0],[3,1,1]],"why":"В левой секции остаётся место для платьев. Справа короткая форма висит над ящиком. Три верхние полки подойдут для свитеров и запасного белья.","toys":{"u4":2,"u2":1,"bin":5},"zone":"Вдоль левой стены стеллажи займут 176,8 из 200 см. Пять коробов внизу, сверху открытые ячейки для книг и поделок.","name":"Арка для чтения","width":120,"names":["База","Для школы","Больше ящиков"],"costs":[27588,31062,36144],"extra":6864,"with":[34452,37926,43008],"keys":["k60","d60","s60","rod","grip","box"],"size":"120 × 232,2 × 56,1 см","features":["Полок 4   /   штанг 1   /   ящиков 0","Полок 4   /   штанг 2   /   ящиков 1","Полок 6   /   штанг 2   /   ящиков 2"]},{"widths":[80,60,60],"site":"Вдоль левой стены, за книжными полками","where":"Левая стена","slot":200,"fit":"Три корпуса суммарно занимают все 200 см. До заказа проверьте длину стены у плинтуса, створки у стола и выдвижение ящиков.","choices":[{"k80":1,"d40":2,"grip":4,"k60":2,"d60":2,"rod":1,"s60":2,"s80":2,"box":1},{"k80":1,"d40":2,"grip":4,"k60":2,"d60":2,"rod":2,"s60":2,"s80":3,"box":2},{"k80":1,"d40":2,"grip":4,"k60":2,"d60":2,"rod":2,"s60":2,"s80":3,"box":4}],"draw":[[6,0,0],[2,1,2],[2,1,0]],"why":"Слева шесть широких полок. В центре два нижних ящика для формы и штанга для блузок. Справа платья на отдельной штанге. Высоту штанг можно менять при сборке.","toys":{"u4":4,"bin":8},"zone":"Между окнами и у входа поместятся два ряда по 140,8 см при запасе места 160 и 155 см. Короба можно подписать по материалам для творчества.","name":"Мастерская","width":200,"names":["База","Для школы","Больше ящиков"],"costs":[50739,56465,63053],"extra":10384,"with":[61123,66849,73437],"keys":["k60","k80","d60","d40","s60","s80","rod","grip","box"],"size":"200 × 232,2 × 56,1 см","features":["Полок 8   /   штанг 1   /   ящиков 1","Полок 10   /   штанг 2   /   ящиков 2","Полок 10   /   штанг 2   /   ящиков 4"]},{"widths":[],"site":"Левая стена у дивана, раздвижные двери","where":"У дивана","slot":180,"fit":"На плане шкафу отведено 180 см. Для обоих купе Е1 потребуется 185 см свободной ширины при сборке. Замерьте участок до установки книжной секции.","choices":[{"c1":1},{"c2":1},{"c3":1}],"draw":[],"why":"Если при сборке доступны 185 × 230 см по ширине и высоте, подойдёт «Экспресс». В тесном месте рассмотрите «Классика Лайт» и уточните монтажные зазоры.","toys":{"u4":2,"bin":4},"zone":"Между окнами стеллажи займут 140,8 из 160 см. Четыре короба внизу. Ящики в основании перегородки в цену не входят.","name":"Спальня за рейками","width":0,"names":["Классика Лайт","Экспресс","Прайм"],"costs":[27736,36567,39207],"extra":5192,"with":[32928,41759,44399],"keys":["c1","c2","c3"],"size":"150 / 180 см","features":["150 × 220 × 60 см","180 × 220 × 60 см","180 × 230 × 57 см"]},{"widths":[60,60,40],"site":"Между окнами, у правого края стола","where":"Между окнами","slot":165,"fit":"Шкаф займёт 160 из 165 см. Оставшиеся 5 см распределите с учётом откосов, штор и стыка со столом. Книги остаются у левой стены.","choices":[{"k60":2,"d60":2,"grip":3,"k40":1,"d40":1,"rod":2,"s60":1,"s40":2},{"k60":2,"d60":2,"grip":3,"k40":1,"d40":1,"rod":2,"s60":2,"s40":3,"box":1},{"k60":2,"d60":2,"grip":3,"k40":1,"d40":1,"rod":2,"s60":2,"s40":3,"box":3}],"draw":[[2,1,0],[2,1,1],[6,0,0]],"why":"Две широкие секции отданы одежде на плечиках. Под короткими вещами есть ящик. Справа шесть узких полок для аксессуаров и сложенных футболок.","toys":{"u4":1,"u2":1,"bin":3},"zone":"У правой стены рядом с диваном стеллажи займут 106,4 из 125 см. Три короба внизу. Сверху остаётся место для коллекций и книг.","name":"Цветная галерея","width":160,"names":["База","Для школы","Больше ящиков"],"costs":[39644,46184,52772],"extra":4268,"with":[43912,50452,57040],"keys":["k60","k40","d60","d40","s60","s40","rod","grip","box"],"size":"160 × 232,2 × 56,1 см","features":["Полок 6   /   штанг 2   /   ящиков 0","Полок 10   /   штанг 2   /   ящиков 1","Полок 10   /   штанг 2   /   ящиков 3"]}],"sliding":[{"dims":"150 × 220 × 60","min":"Уточнить у продавца","info":"Две двери. На плане остаётся 30 см. В названии указаны 4 полки, в характеристиках 7. Сверьте комплект."},{"dims":"180 × 220 × 60","min":"185 × 230 см","info":"Три двери и 9 полок. Нужны дополнительные 5 см по ширине и 10 см по высоте при сборке."},{"dims":"180 × 230 × 57","min":"185 × 250 см","info":"Три двери и 9 полок. Корпус на 3 см мельче, на 10 см выше. Для сборки сверху нужно 20 см."}]}</script>
+<script id="data" type="application/json">[{"name":"Сад с котятами","short":"Больше места для игр на полу","idea":"У правой стены стоит кровать, у входа — диван. Между ними и шкафом остаётся открытый центр для железной дороги, домиков и игр с друзьями.","growth":"Сюжет с котятами можно перенести на сменное панно. Позже на его место встанет однотонная панель с фотографиями.","details":["От левого окна столешница идёт в открытые полки на торце шкафа. Длина вдоль окна — 165 см.","Слева — 200 × 60 см. В одной секции предусмотреть длинные платья, в другой — две переставные штанги.","Кровать вдоль правой стены. Диван у входа справа развёрнут к окнам.","Пять коробов между окнами и тумба слева от входа. На тумбе можно оставить собранный конструктор."],"note":"Между торцом кровати и диваном около 70 см. Заходить к кровати удобнее с ковра, по длинной стороне.","pal":[{"name":"Шалфей и пудра","materials":["шалфей","пудровый","молочный"],"colors":["#A8B39B","#D89B9C","#F3E9D7"],"id":"1А"},{"name":"Небо и охра","materials":["голубой","охра","чернильный"],"colors":["#A6BDCE","#D59536","#334B61"],"id":"1Б"},{"name":"Глина и олива","materials":["сливочный","терракота","оливковый"],"colors":["#EDE2D2","#BA7053","#A4A275"],"id":"1В"},{"name":"Сирень и ежевика","materials":["сиреневый","ежевичный","мятный"],"colors":["#C5AAC4","#784365","#B6C8AE"],"id":"1Г"},{"name":"Лес и овёс","materials":["хвойный","овсяный","янтарный"],"colors":["#576956","#E3CDB1","#C68225"],"id":"1Д"}],"plan":"p0.png","img":["r0-0.jpg","r0-1.jpg"]},{"name":"Арка для чтения","short":"Отдельный уголок с книгами","idea":"Справа диван обрамляют книжные полки и арка с подсветкой. Можно читать вдвоём перед сном, сидя рядом. Кровать остаётся свободной.","growth":"Нижние полки займут книжки с картинками, потом — серии книг и настольные игры. В нише можно менять только обивку и свет.","details":["Столешница под левым окном входит справа в книжную секцию шкафа. Слева к ней примыкает низкая тумба.","В простенке 183 см — корпус 165 × 60 см. Из них 30 см занимают открытые полки, 135 см остаётся под одежду.","Диван вдоль правой стены, кровать справа от входа. Между полками арки заложен проём 180 см.","Короба на низком стеллаже длиной 2 м у левой стены. Верхняя плоскость служит для игры и показа поделок."],"note":"Здесь меньше места для одежды. Перед заказом арки нужно выбрать диван и проверить размер с подлокотниками.","pal":[{"name":"Василёк и мёд","materials":["дымчато-синий","медовый","тёмно-синий"],"colors":["#819CB7","#CDA05A","#364A66"],"id":"2А"},{"name":"Олива и роза","materials":["оливковый","розовый","лесной"],"colors":["#888B64","#D39683","#50583F"],"id":"2Б"},{"name":"Какао и корица","materials":["какао","сливочный","глиняный"],"colors":["#A68D79","#ECDCC7","#A35839"],"id":"2В"},{"name":"Вереск и слива","materials":["вересковый","сливовый","лавандовый"],"colors":["#AB8CA3","#73324F","#CBB9D6"],"id":"2Г"},{"name":"Петрол и карамель","materials":["сине-зелёный","карамель","индиго"],"colors":["#23515C","#BC713B","#253450"],"id":"2Д"}],"plan":"p1.png","img":["r1-0.jpg","r1-1.jpg"]},{"name":"Мастерская","short":"Два стола для разных занятий","idea":"У левого окна можно писать и читать, а на отдельном столике 105 × 65 см — оставить рисунок или недостроенный домик. Два табурета убираются под стол.","growth":"Столик можно убрать целиком и освободить центр. Пробковая доска между окнами подойдёт для расписания и заметок.","details":["Дубовая столешница 165 × 65 см переходит в торцевой стеллаж шкафа слева. Папки и учебники — на полке у руки.","Слева — 200 × 60 см. Внизу ящики для школьной формы, рядом секция с переставной штангой для платьев.","Изголовье у правой стены. Диван справа от входа стоит напротив кровати. Между ними около 114 см.","Между окнами три выкатных модуля для бумаги, красок и игрушек. В тумбе у входа — крупные наборы."],"note":"От столика до изножья около 106 см при задвинутых табуретах. Если нужен весь ковёр, столик легко переставить.","pal":[{"name":"Абрикос и бирюза","materials":["молочный","бирюзовый","абрикосовый"],"colors":["#EEE7D9","#34787A","#E99768"],"id":"3А"},{"name":"Небо и лимон","materials":["светло-голубой","синий","лимонный"],"colors":["#BED0DD","#456B93","#F4C65F"],"id":"3Б"},{"name":"Шалфей и шиповник","materials":["шалфей","эвкалипт","розовый"],"colors":["#B0B39A","#526650","#E1A79C"],"id":"3В"},{"name":"Глициния и мёд","materials":["сиреневый","медовый","лиловый"],"colors":["#CBB4CD","#D69A40","#A77FA1"],"id":"3Г"},{"name":"Песок и кирпич","materials":["песочный","тёмно-синий","кирпичный"],"colors":["#D5BFA6","#304365","#C07056"],"id":"3Д"}],"plan":"p2.png","img":["r2-0.jpg","r2-1.jpg"]},{"name":"Спальня за рейками","short":"Место для сна скрыто от входа","idea":"Короткая перегородка у изголовья отделяет кровать от дивана и игровой зоны. Свет из двух окон проходит между вертикальными дубовыми рейками.","growth":"Перегородку можно сделать съёмной. В тумбе под ней вместо игрушек со временем будут храниться бельё и личные вещи.","details":["Столешница у левого окна поворачивает к боковым полкам. Шкаф и стол соединены открытой угловой секцией.","Слева — 180 × 60 см. Раздвижные фасады оставляют свободным угол у дивана. Полки внутри переставляются.","Кровать вдоль правой стены. Диван стоит слева от входа. Рейки закрывают только 120 см со стороны изголовья.","Четыре короба в простенке и ящики в основании перегородки. Ящики открываются в сторону ковра."],"note":"Вдоль кровати открыт участок 90 см. До заказа стоит разметить перегородку на полу и проверить, удобно ли застилать постель.","pal":[{"name":"Лаванда и лён","materials":["льняной","лавандовый","сливовый"],"colors":["#E0D9CD","#A896BC","#674B70"],"id":"4А"},{"name":"Фисташка и папоротник","materials":["фисташковый","папоротник","кремовый"],"colors":["#B6B79A","#757D53","#EFE3CB"],"id":"4Б"},{"name":"Туман и чернила","materials":["молочный","тёмно-синий","серо-голубой"],"colors":["#EDE4D6","#253B58","#A7BDCF"],"id":"4В"},{"name":"Песок и мандарин","materials":["бежевый","мандариновый","персиковый"],"colors":["#D7BD9F","#C65723","#EAA483"],"id":"4Г"},{"name":"Корица и лагуна","materials":["серый","кирпичный","морская волна"],"colors":["#CDCCCA","#933D31","#145355"],"id":"4Д"}],"plan":"p3.png","img":["r3-0.jpg","r3-1.jpg"]},{"name":"Цветная галерея","short":"Кровать и диван напротив друг друга","idea":"Кровать у левой стены, модульный диван у правой. Между ними остаётся широкий прямоугольный ковёр. Арку за диваном можно просто нарисовать краской.","growth":"Ритм задают постеры и клетчатый текстиль. Их легко заменить. Выкатные ящики под кроватью позже пригодятся для спортивных вещей.","details":["Столешница от узкой полки слева входит в боковину шкафа между окнами. Стул сдвинут вправо от кровати.","В простенке — шкаф 165 × 60 см. Книжные полки вынесены к левой стене, поэтому все три секции отданы одежде.","Кровать с ящиками слева, напротив — компактный диван и лёгкий пуф. Между кроватью и диваном около 4,2 м.","Комод вдоль правой стены у дивана для ежедневных игр. Большие коробки можно убрать под кровать."],"note":"Между боком кровати и линией шкафа около метра для стула. До покупки кровати проверить её внешний габарит и выступ стены 85 мм.","pal":[{"name":"Солнце и море","materials":["жёлтый","бирюзовый","апельсиновый"],"colors":["#F1D16F","#1B666C","#D8602F"],"id":"5А"},{"name":"Лёд и терракота","materials":["ледяной голубой","терракота","синий"],"colors":["#B0C7CA","#A13923","#233B63"],"id":"5Б"},{"name":"Персик и вишня","materials":["пудровый","вишнёвый","коралловый"],"colors":["#E4AD9F","#781D2B","#CF5B43"],"id":"5В"},{"name":"Лайм и кобальт","materials":["лаймовый","кобальт","золотой"],"colors":["#C9CB80","#205184","#F2AE17"],"id":"5Г"},{"name":"Сирень и мох","materials":["сиреневый","мох","фиолетовый"],"colors":["#C3A6C3","#535A27","#885478"],"id":"5Д"}],"plan":"p4.png","img":["r4-0.jpg","r4-1.jpg"]}]</script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const rooms=JSON.parse(by('data').textContent);
+const roles=['Шкаф','Диван','Акцент'], categories=['Стол у левого окна','Шкаф для одежды','Диван и кровать','Хранение игрушек'];
+const number=n=>String(n+1).padStart(2,'0');
+let current=2, choice=[0,0,0,0,0], first=null, plans=false;
+const caption=(i,j)=>plans?'Планировка '+number(i):rooms[i].pal[j].id+' '+rooms[i].pal[j].name;
+const swatches=p=>'<span class="trio">'+p.colors.map((c,m)=>'<i class="sw" style="background:'+c+'" title="'+roles[m]+' · '+p.materials[m]+' '+c+'"></i>').join('')+'</span>';
+function picture(i,j,big=false){
+ const d=rooms[i], optical=plans||j===0?'':'q'+(j%2===0?' rt':'')+(j>2?' bt':'');
+ const alt=d.name+' · '+caption(i,j);
+ return '<button class="pic'+(plans?' plan':'')+'" '+(big?'data-dismiss="yes" aria-label="Закрыть"':'data-zoom="'+i+','+j+'" aria-label="Увеличить. '+alt+'"')+'><img class="'+optical+'" data-source="'+i+','+(plans?'plan':Number(j>0))+'" alt="'+alt+'">'+(big?'':'<span class="zoom">Увеличить</span>')+'</button>';
+}
+function showImages(where){
+ where.querySelectorAll('img[data-source]').forEach(img=>{
+  const [i,s]=img.dataset.source.split(',');
+  img.src=s==='plan'?rooms[i].plan:rooms[i].img[s];
+  img.removeAttribute('data-source');
+ });
+}
+function colors(i,j,side){
+ return rooms[i].pal.map((p,n)=>'<button data-j="'+n+'" data-side="'+side+'" aria-pressed="'+(j===n)+'" class="'+(j===n?'chosen':'')+'" title="'+p.name+'" aria-label="'+p.id+' '+p.name+'"><span class="id">'+p.id+'</span>'+(side==='main'?'<span>'+p.name+'</span>':'')+swatches(p)+'</button>').join('');
+}
+function materials(p){
+ return '<div class="material">'+p.colors.map((c,k)=>'<article><i class="chip" style="background:'+c+'" title="'+c+'"></i><div><small>'+roles[k]+'</small><b>'+p.materials[k]+'</b></div></article>').join('')+'</div>';
+}
+function title(i,j){
+ const p=rooms[i].pal[j];
+ return '<div class="caption"><h3><em>'+(plans?number(i):p.id)+'</em>'+(plans?'Вид сверху · мм':p.name)+'</h3></div>';
+}
+function single(i,j){
+ const d=rooms[i],p=d.pal[j];
+ by('mainpic').innerHTML=picture(i,j)+title(i,j)+(plans?'<p class="sub">Сверху два окна, снизу вход. Расстановка одинакова для всех пяти палитр. Выберите цвет, чтобы вернуться к интерьеру.</p>':materials(p));
+ by('intro').innerHTML='<span class="cap">'+number(i)+' / '+d.short+'</span><h2>'+d.name+'</h2><p class="idea">'+d.idea+'</p>';
+ if(by('specs').dataset.room!==String(i)){
+ by('specs').dataset.room=i;
+ by('specs').innerHTML='<div class="advice">'+d.growth+'</div><details style="margin-top:16px"><summary>Мебель и размеры</summary><dl>'+d.details.map((detail,k)=>'<dt>'+categories[k]+'</dt><dd>'+detail+'</dd>').join('')+'</dl><p>'+d.note+'</p></details><details><summary>Как подстроить стол и шкаф под рост</summary><p>Рабочую часть 120 × 65 см можно поднимать на регулируемых опорах. Сбоку столешница входит в секцию шкафа. Эту часть оставляем неподвижной. Высоту подбираем по локтю сидящей дочери, под ноги ставим опору. Подоконник на высоте 83 см остаётся отдельным.</p><p>Крючок для рюкзака ставим сбоку, штангу в шкафу делаем переставной. Внизу остаются доступные ящики для игрушек, позже для школьных принадлежностей.</p><p>Перед изготовлением проверяем открывание окон и двери, трубы, вентиляцию радиаторов и доступ к кранам.</p></details>';
+ }
+ by('choices').innerHTML=colors(i,j,'main');
+ showImages(by('mainpic'));
+}
+function card(i,j,side){
+ const d=rooms[i],p=d.pal[j];
+ return '<article><div class="row"><div><span class="cap">'+(side===0?'Закреплено':'Для сравнения')+' / '+number(i)+'</span><h2>'+d.name+'</h2></div><button class="action" data-keep="'+side+'">Оставить</button></div>'+picture(i,j)+title(i,j)+'<div class="pairpick">'+colors(i,j,side)+'</div><p class="sub">'+(plans?d.note:roles.map((r,k)=>r+' — '+p.materials[k]).join(' · '))+'</p><p class="idea">'+d.idea+'</p></article>';
+}
+by('tabs').innerHTML=rooms.map((d,i)=>'<button data-tab="'+i+'"><span>'+number(i)+'</span>'+d.name+'</button>').join('');
+function render(){
+ wready();
+ by('tabs').querySelectorAll('button').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===current)));
+ by('compare').textContent=first?'Оставить один':'Сравнить';
+ by('compare').setAttribute('aria-pressed',String(!!first));
+ by('plan').textContent=plans?'Интерьер':(first?'Планы':'План');
+ by('plan').classList.toggle('active',plans);
+ by('plan').setAttribute('aria-pressed',String(plans));
+ by('pair').hidden=by('pairInfo').hidden=!first; by('content').hidden=!!first;
+ const j=choice[current];
+ if(first){by('pair').innerHTML=card(first[0],first[1],0)+card(current,j,1);showImages(by('pair'));}
+ else{by('pair').innerHTML='';single(current,j);}
+}
+const viewer=by('view');
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');
+ if(ev.target===viewer){viewer.close();return;}
+ if(!b)return;
+ const a=b.dataset;
+ if(b.id==='close'||a.dismiss){viewer.close();return;}
+ if(a.zoom){
+  const [i,j]=a.zoom.split(',').map(Number);
+  by('viewname').textContent=rooms[i].name+' / '+caption(i,j);
+  by('viewpic').innerHTML=picture(i,j,true);showImages(by('viewpic'));viewer.showModal();return;
+ }
+ if(b.id==='plan')plans=!plans;
+ else if(b.id==='compare'){
+  if(first)first=null;
+  else{
+   first=[current,choice[current]];
+   if(plans)current=(current+1)%rooms.length;
+   else choice[current]=(choice[current]+1)%5;
+  }
+ }
+ else if(a.tab!==undefined)current=+a.tab;
+ else if(a.keep!==undefined){
+  if(a.keep==='0'){current=first[0];choice[current]=first[1];}
+  first=null;
+ }
+ else if(a.j!==undefined){
+  if(a.side==='0')first[1]=+a.j;
+  else choice[current]=+a.j;
+  plans=false;
+ }else return;
+ render();
+ if(a.j!==undefined){const active=document.querySelector('[data-side="'+a.side+'"][data-j="'+a.j+'"]');active?.focus({preventScroll:true});}
+ if(a.tab!==undefined||a.keep!==undefined||b.id==='compare'){
+  const tb=by('tabs').children[current];if(by('tabs').scrollWidth>by('tabs').clientWidth)by('tabs').scrollLeft=tb.offsetLeft-by('tabs').offsetLeft-6;
+ }
+});
+viewer.addEventListener('close',()=>{by('viewpic').innerHTML='';});
+const wdata=JSON.parse(by('wdatalink').textContent);
+const {catalog,schemes,sliding}=wdata;
+const wrates=Object.fromEntries(Object.entries(catalog).map(([k,v])=>[k,v.price*100]));
+const wselected=schemes.map(()=>1),wlow=schemes.map(()=>true);
+const wfmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
+const wrub=v=>wfmt.format(v/100).replace(/^(\d)(\d\d\d)(?=,|$)/,'$1\u00a0$2')+'\u00a0₽';
+const wcost=counts=>Object.entries(counts).reduce((s,[key,n])=>s+n*wrates[key],0);
+const wlist=(i,j,add)=>({...schemes[i].choices[j],...(add?schemes[i].toys:{})});
+const wblock=by('pricing');
+function wprices(){
+ const p=schemes[current],pick=wselected[current],cnt=wlist(current,pick,wlow[current]);
+ return {p,pick,cnt};
+}
+function wready(){
+ const {p,pick,cnt}=wprices();
+ const joint=first&&first[0]!==current?first[0]:-1;
+ const minimal=['Две секции по 60 см оставляем под вещи на плечиках. В секции 80 см четыре полки для сложенной одежды. Мелочи можно убрать в корзинки.','Слева располагается штанга для длинных вещей. Справа четыре полки для футболок, свитеров и домашней одежды.','Слева четыре широкие полки для трикотажа. В средней секции полки и один ящик, справа одна штанга для платьев и формы.','','Две секции по 60 см отданы одежде на плечиках. Узкая секция справа вмещает четыре полки для футболок и белья.'];
+ const extra=['По одному ящику в секциях 60 см. Одну штангу можно поднять по мере роста ребёнка. Для трикотажа остаётся шесть широких полок справа.','Слева повесьте платья, справа короткие вещи. Два ящика внизу подойдут для носков и белья. Верхние полки оставьте для сезонной одежды.','В средней и правой секциях по два ящика. Разделите школьную форму, домашние вещи, бельё и спортивную одежду. Слева шесть широких полок.','','В одной широкой секции один ящик, в другой два. Разделите вещи для школы и дома. На узких полках справа удобно сложить футболки.'];
+ const tips=p.widths.length?[minimal[current],p.why,extra[current]][pick]:sliding[pick].info+' Минимум для сборки по ширине и высоте — '+sliding[pick].min.toLowerCase()+'.';
+ const openTable=by('qdetail')?.open??true,openOverview=by('qoverview')?.open??(joint>=0);
+ wblock.innerHTML=`
+ <div class="qhead"><div><span class="cap">Лемана ПРО &nbsp; / &nbsp; Уфа &nbsp; / &nbsp; 30.12.2026</span><h2>Шкафы &nbsp;·&nbsp; ${p.name}</h2></div>
+ <div class="qbuttons"><button class="action" data-q="summary">Сравнить планировки</button><button class="action" data-q="save">Скачать расчёт CSV</button><a class="action" href="#tabs">К планам</a></div></div>
+ <p><b>${p.widths.length?'«Лион» &nbsp; · &nbsp; '+p.size+' &nbsp; · &nbsp; Ш × В × Г без ручек':'Шкафы-купе &nbsp; · &nbsp; Ш × В × Г'}</b></p>
+ <p class="qhint">${p.fit}</p>
+ <div class="qgrid" role="group" aria-label="Комплектация">${p.names.map((name,j)=>`
+ <button aria-pressed="${pick===j}" data-q="set" data-pick="${j}"><b>${name}</b><strong id="qp${j}">${wrub(wcost(p.choices[j]))}</strong><span>${p.features[j]}</span></button>`).join('')}</div>
+ <div class="qtotal"><label><input id="qadd" type="checkbox" ${wlow[current]?'checked':''}>Добавить стеллажи и короба для игрушек <b id="qlow">${wrub(wcost(p.toys))}</b></label><span>Итого по расчёту</span><strong aria-live="polite" id="qfinal">${wrub(wcost(cnt))}</strong></div>
+ <div class="qtext"><div><h3>${p.widths.length?'Внутри шкафа «'+p.names[pick]+'»':'Купе «'+p.names[pick]+'»'}</h3><p>${tips}</p></div>
+ <div><h3>Хранение игрушек</h3><p>${p.zone} Это открытые стеллажи «Руан» вместо тумб на эскизе.</p></div></div>
+ <details id="qdetail" ${openTable?'open':''}><summary>Состав и цены &nbsp;·&nbsp; ${p.names[pick]}</summary>
+ <div class="qinfo"><p>Нажмите на артикул, чтобы открыть товар. Меняйте цену в рублях. Она обновится во всех пяти сметах до закрытия страницы.</p>
+ <button class="action" data-q="reset">Вернуть цены магазина</button></div><div id="qmsg" role="status"></div>
+ <div class="qscroll qedit"><table><thead><tr><th>Товар и артикул</th><th>Цена за единицу, ₽</th><th>Количество</th><th>Стоимость</th></tr></thead><tbody>
+ ${Object.entries(cnt).map(([k,n])=>`<tr><td>${catalog[k].title}<a class="qslug" href="${catalog[k].url}" target="_blank" rel="noopener noreferrer">${catalog[k].id}</a></td><td><small>Цена </small><input inputmode="decimal" autocomplete="off" aria-label="Цена, ₽. ${catalog[k].title}" class="${wrates[k]!==catalog[k].price*100?'qedited':''}" value="${String(wrates[k]/100).replace('.',',')}" data-rate="${k}"></td><td><small>× </small>${n}</td><td id="qline${k}">${wrub(n*wrates[k])}</td></tr>`).join('')}
+ </tbody><tfoot><tr><th colspan="3">Шкаф для одежды</th><td id="qcloth">${wrub(wcost(p.choices[pick]))}</td></tr>
+ ${wlow[current]?`<tr><th colspan="3">Хранение игрушек</th><td id="qtoys">${wrub(wcost(p.toys))}</td></tr>`:''}
+ <tr><th colspan="3">Итого</th><td id="qresult">${wrub(wcost(cnt))}</td></tr></tfoot></table></div></details>
+ <details id="qoverview" ${openOverview||joint>=0?'open':''}><summary>Сравнение всех пяти планировок</summary>
+ <p>Первые три суммы в каждой строке относятся только к шкафу. Вариант 2 выделен зелёным. Последний столбец всегда учитывает стеллажи и короба. Название открывает расчёт.</p>
+ <div class="qscroll"><table><thead><tr><th>Планировка</th><th>База</th><th class="qactive">Для школы</th><th>Больше ящиков</th><th>Для игрушек</th><th>№ 2 с хранением</th></tr></thead><tbody id="qrows"></tbody></table></div>
+ <p>В строке 4 указаны купе «Классика Лайт», «Экспресс» и «Прайм» по порядку. У купе нет выдвижных ящиков.</p></details>
+ <p class="qnote">Расчёт одинаков для палитр А–Д. Взяты белые фасады. Отдельно оплачиваются стол, книжная секция у окна, нестандартная отделка, доборы, крепёж к стене, доставка и сборка. Сверьте размеры, наличие, цены и совместимость фурнитуры перед покупкой.</p>`;
+ wupdate();
+}
+function wupdate(){
+ const {p,pick,cnt}=wprices();
+ const editCount=Object.keys(catalog).filter(k=>catalog[k].price*100!==wrates[k]).length;
+ by('qmsg').textContent=editCount?'Изменено цен в каталоге — '+editCount+'. При повторном открытии файла восстановятся цены магазина.':'';
+ const totals={qfinal:wcost(cnt),qresult:wcost(cnt),qlow:wcost(p.toys),qcloth:wcost(p.choices[pick]),qtoys:wcost(p.toys)};
+ p.choices.forEach((v,j)=>totals['qp'+j]=wcost(v));
+ for(const [k,n] of Object.entries(cnt))totals['qline'+k]=n*wrates[k];
+ for(const [id,n] of Object.entries(totals))if(by(id))by(id).textContent=wrub(n);
+ by('qrows').innerHTML=schemes.map((v,i)=>`<tr><th><button data-q="room" data-index="${i}">${i+1}. ${v.name}</button>${first&&i===first[0]?'<span class="qslug">Закреплено</span>':i===current?'<span class="qslug">Открыто</span>':''}</th>${[...v.choices,v.toys,wlist(i,1,true)].map((a,j)=>`<td class="${j===1?'qactive':''}">${wrub(wcost(a))}</td>`).join('')}</tr>`).join('');
+}
+function wedit(el){
+ const k=el.dataset.rate;
+ if(!k)return;
+ const raw=el.value.trim().replace(/\s/g,'').replace(',','.');
+ if(!/^\d{1,7}([.]\d{0,2})?$/.test(raw)){
+  el.setAttribute('aria-invalid','true');
+  by('qmsg').textContent='Введите цену от 0 до 9 999 999,99 ₽. Пока используется последняя верная цена.';return;
+ }
+ el.setAttribute('aria-invalid','false');wrates[k]=Math.round(Number(raw)*100);
+ el.classList.toggle('qedited',wrates[k]!==catalog[k].price*100);wupdate();
+}
+wblock.addEventListener('input',ev=>{if(ev.target.dataset.rate)wedit(ev.target)});
+wblock.addEventListener('focusout',ev=>{
+ const el=ev.target,k=el.dataset.rate;if(!k)return;
+ el.value=String(wrates[k]/100).replace('.',',');el.setAttribute('aria-invalid','false');wupdate();
+});
+wblock.addEventListener('change',ev=>{
+ if(ev.target.id==='qadd'){wlow[current]=ev.target.checked;wready();by('qadd').focus({preventScroll:true});}
+});
+function wcsv(){
+ const {p,pick,cnt}=wprices(), decimal=v=>String(v/100).replace('.',',');
+ const rows=[['Лемана ПРО','Уфа','30.12.2026',p.name,p.names[pick]],['Товар','Артикул','Цена, руб.','Количество','Сумма, руб.','Ссылка']];
+ for(const [k,n] of Object.entries(cnt))rows.push([catalog[k].title,catalog[k].id,decimal(wrates[k]),n,decimal(n*wrates[k]),catalog[k].url]);
+ rows.push(['Итого','','','',decimal(wcost(cnt))],['Расчёт для белых фасадов. Без стола, книжной секции, доборов, доставки и монтажа.']);
+ const content=rows.map(r=>r.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(';')).join('\r\n');
+ const url=URL.createObjectURL(new Blob(['\ufeff',content],{type:'text/csv;charset=utf-8'}));
+ const anchor=document.createElement('a');anchor.download=p.name+' — '+p.names[pick]+'.csv';anchor.href=url;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),4000);
+}
+wblock.addEventListener('click',ev=>{
+ const el=ev.target.closest('button[data-q]');if(!el)return;
+ ev.stopPropagation();const action=el.dataset.q;
+ if(action==='set'){wselected[current]=+el.dataset.pick;wready();wblock.querySelector('[data-pick="'+wselected[current]+'"]').focus({preventScroll:true});}
+ if(action==='reset'){for(const k in catalog)wrates[k]=catalog[k].price*100;wready();}
+ if(action==='summary'){by('qoverview').open=true;by('qoverview').scrollIntoView({block:'start'});}
+ if(action==='save')wcsv();
+ if(action==='room'){current=+el.dataset.index;render();wblock.scrollIntoView({block:'start'});}
+});
+
+const qs=new URLSearchParams(location.search);
+const pick=(k,max,def)=>{const v=Number(qs.get(k));return Number.isInteger(v)&&v>=1&&v<=max?v-1:def};
+current=pick('room',5,2);
+choice[current]=pick('color',5,0);
+wselected[current]=pick('set',3,1);
+wlow[current]=qs.get('toys')!=='0';
+let noteTimer;
+by('sharepick').onclick=async()=>{
+ const x=new URL(location.href);
+ x.search=new URLSearchParams({room:current+1,color:choice[current]+1,set:wselected[current]+1,toys:Number(wlow[current])});
+ x.hash='';
+ const msg=by('notice'),sel=by('selection');
+ sel.hidden=true;
+ try{await navigator.clipboard.writeText(x.href);msg.textContent='Ссылка скопирована';}
+ catch{sel.value=x.href;sel.hidden=false;sel.focus();sel.select();msg.textContent='Скопируйте выделенную ссылку';}
+ msg.hidden=false;clearTimeout(noteTimer);noteTimer=setTimeout(()=>msg.hidden=true,3200);
+};
+render();
+</script></body></html>
